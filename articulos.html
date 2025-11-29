@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title>FÓSFORO – Artículos</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@300;400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <script defer src="main.js"></script>
+</head>
+<body class="theme-dark">
+<header class="main-header">
+  <div class="logo-area">
+    <div class="logo-flare">🔥</div>
+    <div class="logo-text">
+      <span class="logo-title">FÓSFORO</span>
+      <span class="logo-subtitle">Enciende el mundo</span>
+    </div>
+  </div>
+  <nav class="main-nav">
+    <button class="nav-toggle" aria-label="Abrir menú">☰</button>
+    <ul class="nav-links">
+        <li><a href="index.html#home">Home</a></li>
+        <li><a href="comunidad.html">Comunidad</a></li>
+        <li><a href="conocenos.html">Conócenos</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+        <li><a href="articulos.html">Artículos</a></li>
+    </ul>
+  </nav>
+</header>
+<div class="page-frame">
+<main>
+  <section class="section hero hero-small">
+    <div class="issue-badge">Número #01 · Contenido</div>
+    <div class="hero-main">
+      <h1 class="hero-title">Nuestros Artículos</h1>
+      <p class="hero-text">
+        Explora las secciones de Fósforo: Chispas, Ventanas, Circuitos y Comunidad.
+        Lee todo en modo maratón o filtra lo que más te interesa.
+      </p>
+    </div>
+  </section>
+  <section id="articulos" class="section section-alt section-articles">
+    <div class="section-header section-header-row">
+      <div>
+        <h2>Artículos</h2>
+        <p>Explora por sección o lee todo en modo maratón.</p>
+      </div>
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">Todo</button>
+        <button class="filter-btn" data-filter="chispas">Chispas</button>
+        <button class="filter-btn" data-filter="ventanas">Ventanas</button>
+        <button class="filter-btn" data-filter="circuitos">Circuitos</button>
+        <button class="filter-btn" data-filter="comunidad">Comunidad</button>
+      </div>
+    </div>
+    <div class="articles-grid">
+      <article class="article-card" data-category="circuitos">
+        <span class="article-tag tag-tech">Circuitos · Tech</span>
+        <h3>Ciudades Neón: la estética cyberpunk en la vida cotidiana</h3>
+        <p>
+          Cómo la mezcla de anuncios luminosos, pantallas y ruido digital transformó
+          nuestras ciudades en tableros de videojuego.
+        </p>
+        <div class="article-meta">
+          <span>Por Alex Vega</span>
+          <span>10 min read</span>
+        </div>
+      </article>
+      <article class="article-card" data-category="comunidad">
+        <span class="article-tag tag-community">Comunidad</span>
+        <h3>Arte queer y espacios seguros en la era digital</h3>
+        <p>
+          Plataformas, colectivos y proyectos que construyen refugios creativos
+          en medio del scroll infinito.
+        </p>
+        <div class="article-meta">
+          <span>Por Luna Duarte</span>
+          <span>8 min read</span>
+        </div>
+      </article>
+      <article class="article-card" data-category="chispas">
+        <span class="article-tag tag-opinion">Chispas · Opinión</span>
+        <h3>¿Puede el algoritmo ser aliado?</h3>
+        <p>
+          Entre recomendaciones y censuras, exploramos si es posible usar la
+          lógica de la plataforma a favor de nuestras comunidades.
+        </p>
+        <div class="article-meta">
+          <span>Por Fer Amez</span>
+          <span>7 min read</span>
+        </div>
+      </article>
+      <article class="article-card" data-category="ventanas">
+        <span class="article-tag tag-ventanas">Ventanas</span>
+        <h3>Como luces cayendo sobre la ciudad</h3>
+        <p>
+          Relato nocturno de alguien que camina escuchando synthwave mientras ve
+          reflejos fucsia en los charcos de lluvia.
+        </p>
+        <div class="article-meta">
+          <span>Por Tadeo Ríos</span>
+          <span>6 min read</span>
+        </div>
+      </article>
+      <article class="article-card" data-category="circuitos">
+        <span class="article-tag tag-tech">Circuitos · IA</span>
+        <h3>Cerebro al horno: IA para llevar</h3>
+        <p>
+          Entre prompts y burnout digital: cómo la creación con IA puede ser
+          divertida, pero también agotadora.
+        </p>
+        <div class="article-meta">
+          <span>Por Ik Anguiano</span>
+          <span>9 min read</span>
+        </div>
+      </article>
+      <article class="article-card" data-category="comunidad">
+        <span class="article-tag tag-community">Comunidad</span>
+        <h3>Otro tipo de orgullo</h3>
+        <p>
+          Crónica de una marcha, pero también de las amistades y redes que
+          se construyen antes y después del glitter.
+        </p>
+        <div class="article-meta">
+          <span>Por Vero Carapia</span>
+          <span>5 min read</span>
+        </div>
+      </article>
+    </div>
+  </section>
+</main>
+<footer class="main-footer">
+  <p>© 2025 FÓSFORO – Enciende el mundo. Todos los derechos reservados.</p>
+  <p class="footer-links">
+    <a href="index.html#home">Ir a Home</a> ·
+  </p>
+</footer>
+</div>
+</body>
+</html>
